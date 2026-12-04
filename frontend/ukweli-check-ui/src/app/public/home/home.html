@@ -1,0 +1,58 @@
+<section class="hero">
+  <h1>Every verdict shows its evidence.</h1>
+  <p>
+    UkweliCheck AI helps Kenyan researchers find claims in public information and gather the documents that
+    support or contradict them. A person weighs that evidence and signs the verdict. AI never publishes one.
+  </p>
+</section>
+
+<section class="ledger" aria-labelledby="ledger-title">
+  <p class="note">Illustration of a report layout. Not a published fact-check.</p>
+  <h2 id="ledger-title">Claim: “School fees fell by a fifth this year.”</h2>
+
+  <table>
+    <caption class="visually-hidden">Evidence reviewed for this claim</caption>
+    <thead>
+      <tr><th scope="col">Evidence</th><th scope="col">What it shows</th><th scope="col">Relation</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Ministry circular, original PDF</td>
+        <td>Fee cap lowered for day schools only.</td>
+        <td><span class="tag supports">Supports in part</span></td>
+      </tr>
+      <tr>
+        <td>National statistics table</td>
+        <td>Average boarding fees unchanged.</td>
+        <td><span class="tag contradicts">Contradicts in part</span></td>
+      </tr>
+      <tr>
+        <td>Earlier fee guidelines</td>
+        <td>Explains what the previous cap covered.</td>
+        <td><span class="tag context">Context</span></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="verdict">
+    <div>
+      <strong>Misleading</strong>
+      <span class="muted">Accurate for day schools, false for boarding schools.</span>
+    </div>
+    <div class="signoff">Verdict chosen by a fact-checker · approved by a senior reviewer</div>
+  </div>
+</section>
+
+<section class="status" aria-live="polite">
+  <h2>System status</h2>
+  @if (status(); as s) {
+    <ul>
+      <li><span class="dot" [class.ok]="s.api === 'ok'"></span> API: {{ s.api }}</li>
+      <li><span class="dot" [class.ok]="s.ai === 'ok'"></span> AI service: {{ s.ai }}@if (s.aiVersion) { (v{{ s.aiVersion }}) }</li>
+    </ul>
+  } @else if (statusError()) {
+    <p class="error">The API did not respond. Start it with the commands in docs/SETUP.md.</p>
+  } @else {
+    <p class="muted">Checking services…</p>
+  }
+</section>

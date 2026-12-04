@@ -1,0 +1,33 @@
+:host { display: block; padding: 0 clamp(1rem, 5vw, 4rem) 3rem; }
+
+.hero { padding: clamp(2rem, 6vw, 4.5rem) 0 2rem; max-width: 52rem;
+  h1 { font-size: clamp(2.2rem, 5.5vw, 3.8rem); margin: 0 0 1rem; }
+  p { font-size: 1.15rem; color: var(--dust); }
+}
+
+.ledger { background: var(--paper); border: 1px solid var(--rule); border-left: 6px solid var(--rift);
+  border-radius: 4px; padding: 1.5rem clamp(1rem, 3vw, 2rem); max-width: 56rem;
+  .note { font-size: .85rem; color: var(--dust); margin: 0 0 .5rem; }
+  h2 { font-size: 1.5rem; margin: 0 0 1rem; }
+  table { width: 100%; border-collapse: collapse; }
+  th { text-align: left; font-size: .85rem; color: var(--dust); font-weight: 600; border-bottom: 2px solid var(--rift); padding: .4rem .5rem .4rem 0; }
+  td { padding: .7rem .5rem .7rem 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+}
+.tag { font-weight: 600; font-size: .85rem; white-space: nowrap; padding: .15rem .5rem; border-radius: 3px; border: 1px solid currentColor;
+  &.supports { color: var(--acacia); }
+  &.contradicts { color: var(--laterite); }
+  &.context { color: var(--dust); }
+}
+.verdict { margin-top: 1.25rem; display: grid; gap: .35rem;
+  strong { font-family: var(--font-display); font-size: 1.6rem; margin-right: .6rem; }
+  .signoff { font-size: .85rem; color: var(--dust); }
+}
+
+.status { margin-top: 2.5rem;
+  h2 { font-size: 1.2rem; }
+  ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .3rem; }
+}
+.dot { display: inline-block; width: .7rem; height: .7rem; border-radius: 50%; background: var(--laterite); margin-right: .4rem;
+  &.ok { background: var(--acacia); }
+}
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }

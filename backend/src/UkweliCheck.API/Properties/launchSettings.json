@@ -1,0 +1,16 @@
+{
+  "profiles": {
+    "http": {
+      "commandName": "Project",
+      "launchBrowser": false,
+      "applicationUrl": "http://localhost:5000",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "Jwt__Key": "dev-only-key-change-me-0123456789abcdef0123456789",
+        "Ai__ApiKey": "dev-ai-key",
+        "Seed__AdminEmail": "admin@ukwelicheck.local",
+        "Seed__AdminPassword": "ChangeMe!12345"
+      }
+    }
+  }
+}
